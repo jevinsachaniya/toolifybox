@@ -1,8 +1,12 @@
+import { BLOG_POSTS } from './app/data/blogs.js';
+
 export const DEFAULT_SITE_URL = 'https://wemakepdf.com';
 
 export const SITE_ROUTES = [
   '/',
   '/about',
+  '/blog',
+  ...BLOG_POSTS.map(post => `/blog/${post.slug}`),
   '/contact',
   '/privacy',
   '/scanify-privacy',

@@ -22,6 +22,7 @@ const year = new Date().getFullYear();
         <h2>Company</h2>
         <NuxtLink to="/">Home</NuxtLink>
         <NuxtLink to="/tools">All Tools</NuxtLink>
+        <NuxtLink to="/blog">Blog</NuxtLink>
         <NuxtLink to="/about">About Us</NuxtLink>
         <NuxtLink to="/contact">Contact Support</NuxtLink>
         <NuxtLink to="/privacy">Privacy Policy</NuxtLink>

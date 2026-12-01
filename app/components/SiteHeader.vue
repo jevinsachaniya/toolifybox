@@ -365,6 +365,7 @@ onBeforeUnmount(() => {
           </Transition>
         </div>
 
+        <NuxtLink to="/blog">Blog</NuxtLink>
         <NuxtLink to="/about">About</NuxtLink>
         <NuxtLink to="/contact">Contact</NuxtLink>
       </nav>
@@ -391,6 +392,7 @@ onBeforeUnmount(() => {
           <nav class="mobile-primary-links" aria-label="Mobile main navigation">
             <NuxtLink to="/" @click="closeMenu">Home</NuxtLink>
             <NuxtLink to="/tools" @click="closeMenu">All tools</NuxtLink>
+            <NuxtLink to="/blog" @click="closeMenu">Blog</NuxtLink>
             <NuxtLink to="/about" @click="closeMenu">About</NuxtLink>
             <NuxtLink to="/contact" @click="closeMenu">Contact</NuxtLink>
           </nav>
