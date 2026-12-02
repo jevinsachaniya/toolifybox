@@ -1,1 +1,1 @@
-export const SITE_VERSION = '1.0.21';
+export const SITE_VERSION = '1.0.22';

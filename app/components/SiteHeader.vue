@@ -1,5 +1,5 @@
 <script setup>
-import { ArrowUpRight, ChevronDown, Menu, Search, X } from '@lucide/vue';
+import { ArrowUpRight, ChevronDown, Menu, Search, Smartphone, X } from '@lucide/vue';
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 
 const route = useRoute();
@@ -102,7 +102,7 @@ const row2Categories = [
     tools: [
       { name: 'Bulk File Renamer', path: '/tools/bulk-file-renamer', icon: '/icons/tools/bulk-file-renamer.svg' },
       { name: 'Merge Excel', path: '/tools/merge-excel', icon: '/icons/tools/merge-excel.svg' },
-      { name: 'Business Card Scanner', path: 'https://scan.wemakepdf.com?ref=wemakepdf', icon: '/icons/tools/business-card-scanner.svg' },
+      { name: 'Business Card Scanner', path: 'https://scanify.wemakepdf.com?ref=wemakepdf', icon: '/icons/tools/business-card-scanner.svg' },
       { name: 'HTML to Image', path: '/tools/html-to-image', icon: '/icons/tools/html-to-image.svg' },
       { name: 'Image to SVG', path: '/tools/image-to-svg', icon: '/icons/tools/image-to-svg.svg' },
       { name: 'CSV to JSON', path: '/tools/csv-to-json', icon: '/icons/tools/csv-to-json.svg' },
@@ -371,6 +371,16 @@ onBeforeUnmount(() => {
       </nav>
 
       <ThemeToggle />
+      <a
+        class="header-action"
+        href="https://scanify.wemakepdf.com/?ref=wemakepdf#download"
+        target="_blank"
+        rel="noopener noreferrer"
+        title="Download Scanify Android Application"
+      >
+        <Smartphone :size="16" />
+        <span>Scanify App</span>
+      </a>
       <NuxtLink class="header-action" to="/tools">Open tools <ArrowUpRight :size="16" /></NuxtLink>
       <button
         type="button"
@@ -395,6 +405,15 @@ onBeforeUnmount(() => {
             <NuxtLink to="/blog" @click="closeMenu">Blog</NuxtLink>
             <NuxtLink to="/about" @click="closeMenu">About</NuxtLink>
             <NuxtLink to="/contact" @click="closeMenu">Contact</NuxtLink>
+            <a
+              href="https://scanify.wemakepdf.com/?ref=wemakepdf#download"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mobile-app-link"
+              @click="closeMenu"
+            >
+              Download Scanify App
+            </a>
           </nav>
           <div class="mobile-tool-finder">
             <span class="mobile-nav-label">Tool library</span>
@@ -412,3 +431,14 @@ onBeforeUnmount(() => {
     </Transition>
   </header>
 </template>
+
+<style scoped>
+.mobile-app-link {
+  color: #f43f5e !important;
+  font-weight: 700;
+}
+
+:global(html[data-theme='light']) .mobile-app-link {
+  color: #e11d48 !important;
+}
+</style>
